@@ -6,9 +6,13 @@
 
 [English](README.en.md) | **简体中文**
 
-**CSI** — Ctrl+Shift+I，每个程序员都按过的 DevTools 快捷键；也是 Crime Scene Investigation——AI 勘查浏览器案发现场。
+写完一个搜索框，怎样让 Agent 自己验收？CSI 把编程助手连到你平时用的 Chrome。它能在独立的标签组里输入关键词、检查结果并截图，你可以随时查看操作过程。
 
-**给 AI agent 用的浏览器自动化(browser automation)工具。** 让 AI(Claude Code 及其它 agent)控制你**真实的 Chrome 浏览器**——导航、点击、输入、读取页面、截图、保存 PDF——使用你实际的登录态。不需要带自动化标记的浏览器,也不需要单独的 profile:agent 直接驱动你正在用的那台 Chrome。底层是本地 Go daemon 加 Chrome 扩展(MV3),通过 **Chrome DevTools Protocol (CDP)** 执行——相比 MCP 浏览器控制或 Playwright/Selenium,它是需要**真实登录态**(而非全新无头 profile)时的轻量替代。
+**[安装与快速开始](https://ximing.github.io/csi/#quickstart)** · [Chrome 扩展](https://chromewebstore.google.com/detail/csi/mlnlngdpkodcnblmdgdnlaidijaffeol) · [下载本机服务](https://github.com/ximing/csi/releases/latest) · [作品介绍](https://ximing.ren/works/csi/)
+
+装好扩展和本机服务后，可以把下面这条任务交给已接入 CSI 的助手。它只会操作一页公开示例。
+
+> 打开 [RabJS 在线示例](https://ximing.github.io/rab/#/guides/demos)，读出计数器的初值，点击一次「+1」，核对读数增加了 1，再截一张图。
 
 ## 架构
 

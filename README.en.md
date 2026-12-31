@@ -6,9 +6,13 @@
 
 **English** | [简体中文](README.md)
 
-**CSI** — Ctrl+Shift+I，每个程序员都按过的 DevTools 快捷键；也是 Crime Scene Investigation——AI 勘查浏览器案发现场。
+CSI lets a coding agent use your regular Chrome session. It can open a dedicated tab group, enter a search query, check the results and capture a screenshot. You can follow the steps in the same browser.
 
-**Browser automation for AI agents.** Let AI (Claude Code and other agents) control your **real Chrome browser** — navigate, click, type, read pages, take screenshots, save PDFs — using your actual login sessions. No automation-flagged browser, no separate profile: the agent drives the Chrome you already use. Under the hood it's a local Go daemon plus a Chrome extension (MV3) talking over the **Chrome DevTools Protocol (CDP)** — a lightweight alternative to MCP-based browser control or Playwright/Selenium when you need your **real login sessions** instead of a fresh headless profile.
+**[Installation guide](https://ximing.github.io/csi/#quickstart)** · [Chrome extension](https://chromewebstore.google.com/detail/csi/mlnlngdpkodcnblmdgdnlaidijaffeol) · [Local daemon](https://github.com/ximing/csi/releases/latest) · [Project overview](https://ximing.ren/works/csi/)
+
+After connecting the extension and daemon, try giving your agent this task on a public demo page.
+
+> Open the [RabJS examples](https://ximing.github.io/rab/#/guides/demos), read the counter, click “+1” once, check that the value increased by one and take a screenshot.
 
 ## Architecture
 
